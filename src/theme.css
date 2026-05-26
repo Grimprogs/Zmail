@@ -1,0 +1,38 @@
+/* ============================================================
+   ZMAIL — shadcn/ui Theme Overrides
+   ============================================================
+   shadcn/ui components use CSS variables for theming.
+   We map our design system tokens to shadcn's expected vars.
+   ============================================================ */
+
+:root {
+  --background: 228 14% 4%;
+  --foreground: 227 33% 96%;
+  --card: 228 15% 7%;
+  --card-foreground: 227 33% 96%;
+  --popover: 228 15% 7%;
+  --popover-foreground: 227 33% 96%;
+  --primary: 239 84% 67%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 228 14% 14%;
+  --secondary-foreground: 227 33% 96%;
+  --muted: 228 14% 14%;
+  --muted-foreground: 226 12% 55%;
+  --accent: 228 14% 14%;
+  --accent-foreground: 227 33% 96%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 231 18% 15%;
+  --input: 231 18% 15%;
+  --ring: 239 84% 67%;
+  --radius: 0.625rem;
+
+  --sidebar-background: 228 15% 5%;
+  --sidebar-foreground: 226 12% 55%;
+  --sidebar-primary: 239 84% 67%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 228 14% 14%;
+  --sidebar-accent-foreground: 227 33% 96%;
+  --sidebar-border: 231 18% 15%;
+  --sidebar-ring: 239 84% 67%;
+}
